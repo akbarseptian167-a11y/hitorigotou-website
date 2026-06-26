@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akbar Septian — Portofolio Minimalis Responsif</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="progress"></div>
+
+  <!-- NAVBAR UTAMA -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#hero" class="logo">AKBAR SEPTIAN</a>
+      <nav>
+        <div class="nav-links">
+          <a href="#about">Tentang</a>
+          <a href="#timeline">Riwayat</a>
+          <a href="#portfolio">Portofolio</a>
+          <a href="#price">Tarif</a>
+          <a href="#contact">Kontak</a>
+        </div>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Buka Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">Tentang</a>
+      <a href="#timeline">Riwayat</a>
+      <a href="#portfolio">Portofolio</a>
+      <a href="#price">Tarif</a>
+      <a href="#contact">Kontak</a>
+    </div>
+  </header>
+
+  <!-- SATU CONTAINER UTAMA (SEAMLESS) -->
+  <main class="unified-wrapper">
+    
+    <!-- HERO SECTION -->
+    <section id="hero" class="page-section">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <span class="badge">Open for Freelance Projects</span>
+          <h1 class="hero-title">Akbar Septian</h1>
+          <p class="hero-sub">Pelajar &amp; Front-End Web Developer</p>
+          <p class="hero-typing">
+            <span id="typingText"></span><span class="cursor"></span>
+          </p>
+          <div class="hero-btns">
+            <a href="#about" class="btn-primary">Baca Profil</a>
+            <a href="#portfolio" class="btn-outline">Lihat Karya</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="ChatGPT Image Jun 15, 2026, 09_44_10 PM.png" alt="Foto Profil Akbar" class="img-responsive profile-rounded">
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- TENTANG SAYA & HOBI -->
+    <section id="about" class="page-section">
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="about-grid">
+        <div class="about-text-block">
+          <p>Halo! Saya Akbar Septian, seorang pelajar sekaligus Front-End Web Developer yang fokus pada pembuatan desain antarmuka bersih, rapi, dan interaktif. Saya selalu mengutamakan keselarasan visual dan struktur kode yang optimal untuk memberikan pengalaman pengguna terbaik di semua perangkat.</p>
+          <p>Dengan semangat belajar yang tinggi, saya siap membantu merealisasikan ide digital Anda menjadi website fungsional menggunakan teknologi web modern seperti HTML, CSS, dan JavaScript.</p>
+          
+          <!-- SEKSI HOBI KAMU ADA DI SINI -->
+          <div class="hobby-section">
+            <h4>Hobi &amp; Minat:</h4>
+            <div class="hobby-tags">
+              <span class="hobby-item"> Badminton</span>
+              <span class="hobby-item"> Melukis</span>
+              <span class="hobby-item"> Membaca Buku</span>
+              <span class="hobby-item"> Belajar Hal Baru</span>
+            </div>
+          </div>
+
+          <a href="https://wa.me/6282231533102" class="btn-wa" target="_blank">Hubungi via WhatsApp</a>
+        </div>
+        <div class="about-image-block">
+          <img src="download (2).jpg" alt="Karakter Pendukung Tentang Saya" class="img-responsive image-rounded">
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- RIWAYAT SEKOLAH KAMU SUDAH UPDATE DI SINI -->
+    <section id="timeline" class="page-section">
+      <h2 class="section-title">Riwayat Edukasi</h2>
+      <div class="timeline-grid">
+        
+        <div class="timeline-box">
+          <span class="tl-date">2026 — Sekarang <mark class="status-badge">Aktif</mark></span>
+          <h3>SMK Karya Guna 1</h3>
+          <p>melanjutkan ke bidang teknologi telekomunikasi dan teknik elektronika industri meskipun berpandangan jauh dari RPL tetapi saya masih bisa belajar otodidak</p>
+        </div>
+
+        <div class="timeline-box">
+          <span class="tl-date">2022 — 2026</span>
+          <h3>SMPN Bidayatul Hidayah</h3>
+          <p>Mulai mengenal dunia teknologi dasar, aktif dalam kegiatan belajar, dan mengembangkan minat awal di bidang desain digital.</p>
+        </div>
+
+        <div class="timeline-box">
+          <span class="tl-date">2016 — 2022</span>
+          <h3>SDN Marga Mulya</h3>
+          <p>Menempuh pendidikan dasar enam tahun, membangun karakter, serta fondasi akademik awal yang kuat.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- PETA LOKASI SEKOLAH -->
+    <section id="school-map" class="page-section">
+      <h2 class="section-title">Lokasi / Peta Wilayah Sekolah</h2>
+      <p class="map-desc">Berikut adalah visualisasi peta area jangkauan sekolah dan tempat saya menempuh pendidikan:</p>
+      <div class="map-container">
+        <!-- Peta Google Maps Responsif -->
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.081123456789!2d106.980000!3d-6.240000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTQnMjQuMCJTIDEwNsKwNTgnNDguMCJF!5e0!3m2!1sid!2sid!4v1719391000000!5m2!1sid!2sid" 
+          width="100%" 
+          height="350" 
+          style="border:0; border-radius: 8px;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="page-section">
+      <h2 class="section-title">Portofolio Karya</h2>
+      <div class="portfolio-grid">
+        
+        <div class="portfolio-card">
+          <span class="item-cat">Corporate Web</span>
+          <h3>Website Company Profile</h3>
+          <p>Desain website profil perusahaan yang elegan dan interaktif untuk meningkatkan kredibilitas bisnis. Dilengkapi dengan struktur halaman yang rapi seperti Tentang Kami, Layanan, Galeri Kegiatan, serta formulir kontak langsung.</p>
+          <button class="btn-sm">Lihat Detail</button>
+        </div>
+
+        <div class="portfolio-card">
+          <span class="item-cat">Marketing Page</span>
+          <h3>Landing Page Produk</h3>
+          <p>Halaman penawaran produk tunggal yang dirancang khusus dengan fokus tinggi pada konversi penjualan. Mengutamakan kecepatan muat halaman (fast loading), visual yang memikat mata, dan penempatan tombol Call-to-Action (CTA) yang strategis.</p>
+          <button class="btn-sm">Lihat Detail</button>
+        </div>
+
+        <div class="portfolio-card">
+          <span class="item-cat">Web Application</span>
+          <h3>Aplikasi Data Penjualan</h3>
+          <p>Sistem aplikasi berbasis web untuk mencatat, mengelola, dan menampilkan grafik laporan transaksi secara real-time. Memudahkan pemilik bisnis dalam memantau statistik omzet bulanan dan manajemen stok barang secara digital.</p>
+          <button class="btn-sm">Lihat Detail</button>
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- HARGA / PRICING BOX -->
+    <section id="price" class="page-section">
+      <h2 class="section-title">Layanan &amp; Investasi</h2>
+      <div class="price-grid">
+        <div class="price-chibi-box">
+          <img src="images (7).jpg" alt="Chibi Character" class="img-responsive image-rounded">
+        </div>
+        <div class="price-info-box">
+          <span class="price-tag">PAKET PENGEMBANGAN MANDIRI</span>
+          <h3>Jasa Pembuatan Per Halaman</h3>
+          <div class="amount">Rp 450k+ <span>/ Halaman</span></div>
+          <p class="price-intro">Solusi website profesional berkinerja tinggi yang disesuaikan khusus untuk kebutuhan profil digital Anda.</p>
+          <ul class="features-list">
+            <li>Tata Letak Responsif Sempurna (Mobile, Tab, PC)</li>
+            <li>Optimasi Kode Bersih &amp; Cepat Diakses</li>
+            <li>Tombol Kontak Otomatis Langsung Ke WhatsApp</li>
+            <li>Garansi Perbaikan Ringan &amp; Error</li>
+          </ul>
+          <a href="#contact" class="btn-price-cta">Pesan Jasa Sekarang</a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- KONTAK -->
+    <section id="contact" class="page-section contact-center">
+      <h2>Mari Mulai Proyek Anda!</h2>
+      <p>Buka ruang diskusi untuk membangun produk website impian Anda bersama saya. Silakan hubungi melalui saluran di bawah ini:</p>
+      
+      <div class="contact-buttons-container">
+        <a href="https://wa.me/6282231533102" class="btn-contact-main" target="_blank">WhatsApp: 082231533102</a>
+        <a href="mailto:akbarseptian167@gmail.com" class="btn-contact-email" target="_blank">Email Me</a>
+        <a href="https://www.tiktok.com/@webdev354" class="btn-contact-tiktok" target="_blank">TikTok: @webdev354</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <p>&copy; 2026 <strong>Akbar Septian</strong>. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
